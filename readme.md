@@ -1,6 +1,6 @@
 Markdown
 
-## 1. What is the difference between getElementById, getElementsByClassName, and querySelector / querySelectorAll?
+# 1. What is the difference between getElementById, getElementsByClassName, and querySelector / querySelectorAll?
 
 - getElementByID('id')-
   - Select a single element by id.
@@ -17,7 +17,7 @@ Markdown
 - querySelectorAll('selector')-
   - Selects all matching CSS selector.
 
-## 2. How do you create and insert a new element into the DOM?
+# 2. How do you create and insert a new element into the DOM?
 
 - Create a new element using document.createElement().
 

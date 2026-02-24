@@ -132,7 +132,7 @@ function renderJobs() {
 
         <button onclick="deleteJob(${job.id})"
           class="text-gray-400 hover:text-red-500 text-sm">
-          🗑
+          <img src="delete-button.png"> 
         </button>
       </div>
     `;
